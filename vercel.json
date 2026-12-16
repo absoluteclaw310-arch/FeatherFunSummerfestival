@@ -1,6 +1,12 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/llms.txt",
+      "destination": "/llms.txt"
+    }
+  ],
   "headers": [
     {
       "source": "/llms.txt",
