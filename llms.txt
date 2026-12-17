@@ -17,7 +17,7 @@
 
 ## Event Details
 
-- **Date:** Thursday, July 17, 2027
+- **Date:** Thursday, July 18, 2027
 - **Location:** 529 Burdeck St, Schenectady, NY
 - **Parking:** Free
 - **Accessibility:** Stroller & wheelchair friendly, ADA accessible
@@ -81,7 +81,7 @@ pigeon festival, summer festival, family event, free event, Schenectady events, 
 |------|-------------|
 | [Home](https://feathersandfun.com/index.html) | Main festival page with countdown, gallery, and highlights |
 | [Stars of the Show](https://feathersandfun.com/stars.html) | Pigeon breed showcase and public learning experience |
-| [Sponsors](https://feathersandfun.com/sponsors.html) | 2026 festival partners and local business supporters |
+| [Sponsors](https://feathersandfun.com/sponsors.html) | 2027 festival partners and local business supporters |
 | [Become a Sponsor](https://feathersandfun.com/become-sponsor.html) | Sponsorship tiers and online payment via Stripe |
 | [Contact](https://feathersandfun.com/contact.html) | Festival contact form and organizer inquiries |
 | [Accessibility](https://feathersandfun.com/accessibility.html) | WCAG 2.1 commitment and accessibility features |
